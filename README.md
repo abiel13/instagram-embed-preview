@@ -12,6 +12,10 @@ python -m embed_preview "https://www.instagram.com/p/fA9uwTtkSN/"
 
 This is the public post URL from Instagram's documentation. The command creates `preview.html` in the current directory. Open that file in a browser to view the post.
 
+## Live example
+
+[Open the deployed preview](https://instagram-embed-preview.vercel.app). The live site shows the documented sample post; the CLI can generate a local preview for another public post or Reel URL.
+
 ## What to expect
 
 - The post is shown in Instagram's own embed format.
